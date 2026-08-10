@@ -1,0 +1,6 @@
+{
+  "name": "BRACHO MEN - Men's Fashion & Apparel",
+  "description": "Tienda virtual profesional de ropa para hombre con catálogo completo, gestión de inventario por talla y color, carrito de compras, checkout, pedidos por WhatsApp y panel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
